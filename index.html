@@ -1,0 +1,229 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>متجر لمسة (نموذج) | إكسسوارات وورد وهدايا</title>
+<meta name="description" content="نموذج متجر إكسسوارات وورد وهدايا، والطلب عن طريق واتساب.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Aref+Ruqaa:wght@700&family=Tajawal:wght@400;700&display=swap">
+<style>
+:root{--paper:#f6f1e7;--ink:#2b2622;--red:#a63d2f;--card:#fffdf8;--tape:rgba(214,190,130,.65);color-scheme:light}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.7 Tajawal,Tahoma,sans-serif}
+main{max-width:900px;margin:auto;padding:24px 16px}
+h1,h2,h3{font-family:"Aref Ruqaa",serif;line-height:1.4;margin:0}
+h1{font-size:44px;color:var(--red)} h2{font-size:28px;margin:40px 0 16px}
+header{text-align:center}
+.note{border:1.5px dashed var(--red);color:var(--red);padding:8px;text-align:center}
+.btn{display:inline-block;padding:10px 22px;border:1.5px solid var(--ink);border-radius:40px;color:var(--ink);background:none;font:700 15px Tajawal,sans-serif;text-decoration:none;cursor:pointer}
+.main-btn,[aria-pressed=true]{background:var(--ink);color:var(--paper)}
+:focus-visible{outline:3px solid var(--red);outline-offset:3px}
+#tabs{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin-bottom:24px}
+#grid{display:grid;grid-template-columns:repeat(2,1fr);gap:24px 14px}
+@media(min-width:700px){#grid{grid-template-columns:repeat(3,1fr)}}
+.card{position:relative;background:var(--card);padding:8px 8px 14px;text-align:center;box-shadow:0 3px 10px #3c28142b;transform:rotate(-1deg)}
+.card:nth-child(even){transform:rotate(1deg)}
+.card:before{content:"";position:absolute;top:-9px;left:32%;width:36%;height:18px;background:var(--tape)}
+.pic{aspect-ratio:1;background:#e9dfcd;display:grid;place-items:center;font:64px "Aref Ruqaa",serif;color:var(--red)}
+.pic img{width:100%;height:100%;object-fit:cover}
+.price{color:var(--red);font-weight:700;margin-bottom:8px}
+details{background:var(--card);padding:12px 16px;margin-bottom:8px}
+summary{font-weight:700;cursor:pointer}
+footer{text-align:center;margin-top:40px}
+.line{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin-bottom:8px}
+.line span{flex:1}
+.f{display:grid;gap:10px}
+label{display:grid;font-weight:700}
+input,textarea,select{width:100%;padding:10px;border:1.5px solid var(--ink);border-radius:8px;background:var(--card);color:var(--ink);font:16px Tajawal,sans-serif}
+.opt{display:flex;gap:10px;align-items:start}.opt input{width:auto;margin-top:8px}
+.tot div{display:flex;justify-content:space-between}
+.box{border:1px dashed var(--red);border-radius:8px;padding:10px;margin-bottom:8px}
+dialog{width:min(520px,94vw);max-height:90vh;border:1.5px solid var(--ink);border-radius:16px;background:var(--paper);color:var(--ink);padding:16px}
+dialog::backdrop{background:#0008}
+.ph{display:flex;justify-content:space-between;align-items:center;margin-bottom:12px}.ph h2{margin:0}
+.toast{position:fixed;inset-inline:0;bottom:20px;margin:auto;width:fit-content;max-width:90%;background:var(--ink);color:var(--paper);padding:8px 18px;border-radius:40px;z-index:9}
+#bar{position:sticky;bottom:12px;display:block;width:max-content;margin:16px auto 0}
+</style>
+</head>
+<body>
+<main>
+<header>
+  <h1>متجر لمسة</h1>
+  <p>إكسسوارات وورد وهدايا، والطلب عالواتساب</p>
+  <a class="btn main-btn" data-wa="السلام عليكم، عندي سؤال">راسلنا واتساب</a>
+  <p class="note">هذا نموذج للعرض فقط، المنتجات والأسعار مو حقيقية</p>
+</header>
+
+<h2>المنتجات</h2>
+<div id="tabs"></div>
+<div id="grid"></div>
+<button type="button" class="btn main-btn" id="bar" data-act="cart">السلة (0)</button>
+
+<h2>شلون تطلب؟</h2>
+<ol>
+  <li>ضيف المنتجات للسلة</li>
+  <li>اضغط "إتمام الطلب" واكتب معلوماتك واختار طريقة الدفع</li>
+  <li>أرسل الطلب على واتساب أو انسخه</li>
+</ol>
+
+<h2>أسئلة</h2>
+<details><summary>شكد التوصيل ولوين؟</summary><p>لكل المحافظات. النجف 3,000 د.ع، وباقي المحافظات 5,000 د.ع، ومجاني من 100,000 د.ع (أسعار تجريبية).</p></details>
+<details><summary>شلون الدفع؟</summary><p>عند الاستلام أو دفع إلكتروني.</p></details>
+<details><summary>أكدر أرجع أو أبدل؟</summary><p>[يحدده صاحب المحل]</p></details>
+
+<footer>
+  <a class="btn" data-wa="السلام عليكم">واتساب</a>
+  <p>إنستغرام: [اسم الحساب]</p>
+</footer>
+</main>
+<dialog id="ov"><div id="panel"></div></dialog>
+<script>
+// Owner: put the WhatsApp number here, like "9647XXXXXXXXX"
+const PHONE = "";
+// Owner: change products here. photo: "images/watch.jpg"
+const items = [
+  {type:"accessory", icon:"⌚", name:"ساعة كلاسيك", price:25000, photo:""},
+  {type:"flower",    icon:"🌷", name:"باقة ورد",     price:20000, photo:""},
+  {type:"accessory", icon:"🕶️", name:"نظارة شمسية", price:15000, photo:""},
+  {type:"accessory", icon:"📿", name:"سوار",        price:8000,  photo:""},
+  {type:"gift",      icon:"🎁", name:"بوكس هدية",   price:35000, photo:""},
+  {type:"accessory", icon:"💍", name:"خاتم",        price:10000, photo:""}
+];
+const tabs = {all:"الكل", accessory:"إكسسوار", flower:"ورد", gift:"هدايا"};
+const money = n => n.toLocaleString("en-US") + " د.ع";
+const wa = text => `https://wa.me/${PHONE}?text=${encodeURIComponent(text)}`;
+
+function show(type){
+  grid.innerHTML = items.filter(i => type === "all" || i.type === type).map(i => `
+    <article class="card">
+      <div class="pic">${i.photo ? `<img src="${i.photo}" alt="${i.name}">` : `<span aria-hidden="true">${i.icon}</span>`}</div>
+      <h3>${i.name}</h3>
+      <div class="price">${money(i.price)}</div>
+      <button class="btn" data-act="add" data-id="${items.indexOf(i)}">ضيف للسلة</button>
+    </article>`).join("");
+  for (const b of document.querySelectorAll("#tabs button")) b.setAttribute("aria-pressed", b.value === type);
+}
+
+const tabs_el = document.getElementById("tabs");
+tabs_el.innerHTML = Object.entries(tabs).map(([v, label]) => `<button class="btn" value="${v}">${label}</button>`).join("");
+tabs_el.onclick = e => { if (e.target.value) show(e.target.value); };
+for (const a of document.querySelectorAll("[data-wa]")) a.href = wa(a.dataset.wa);
+show("all");
+
+// ---------- order and payment (same as xswaries) ----------
+// Demo values. The owner changes these.
+const SHOP = {deliveryNajaf:3000, delivery:5000, freeOver:100000, payInfo:"", payLink:""};
+const PROV = ['بغداد','النجف','كربلاء','بابل','البصرة','ذي قار','ميسان','المثنى','القادسية','واسط','ديالى','صلاح الدين','الأنبار','كركوك','نينوى','أربيل','دهوك','السليمانية'];
+const CKEY = "lamsa_cart_v1";
+const $ = s => document.querySelector(s);
+
+let cart = {};
+try { cart = JSON.parse(localStorage.getItem(CKEY) || "{}") || {}; } catch (e) {}
+const saveCart = () => { try { localStorage.setItem(CKEY, JSON.stringify(cart)); } catch (e) {} };
+const cartItems = () => Object.entries(cart).map(([n, q]) => ({n, p:items[n], q})).filter(x => x.p && x.q > 0);
+const sub = () => cartItems().reduce((a, x) => a + x.p.price * x.q, 0);
+const feeFor = (prov, s) => SHOP.freeOver > 0 && s >= SHOP.freeOver ? 0 : prov === "النجف" ? SHOP.deliveryNajaf : SHOP.delivery;
+const badge = () => $("#bar").textContent = `السلة (${cartItems().reduce((a, x) => a + x.q, 0)})`;
+const waNum = s => { let d = String(s || "").replace(/\D/g, ""); if (d.startsWith("00")) d = d.slice(2); if (d.startsWith("0")) d = "964" + d.slice(1); return d; };
+
+function toast(m){
+  const t = document.createElement("div");
+  t.className = "toast"; t.textContent = m; t.setAttribute("role", "status");
+  (ov.open ? ov : document.body).appendChild(t);
+  setTimeout(() => t.remove(), 2400);
+}
+function openPanel(title, html){
+  panel.innerHTML = `<div class="ph"><h2>${title}</h2><button type="button" class="btn" data-act="close" aria-label="إغلاق">×</button></div>${html}`;
+  if (!ov.open) ov.showModal();
+}
+
+function cartPanel(){
+  const it = cartItems();
+  if (!it.length) return openPanel("السلة", "<p>السلة فارغة. اختر منتجاً وأضفه.</p>");
+  openPanel("السلة", it.map(({n, p, q}) => `<div class="line"><span>${p.name} × ${q}<br>${money(p.price)}</span>
+    <button class="btn" data-act="dec" data-id="${n}" aria-label="أنقص ${p.name}">−</button>
+    <button class="btn" data-act="inc" data-id="${n}" aria-label="زد ${p.name}">+</button>
+    <button class="btn" data-act="rm" data-id="${n}" aria-label="احذف ${p.name}">×</button></div>`).join("") +
+    `<p class="price">المجموع: ${money(sub())}</p><p>التوصيل يُحسب في الخطوة التالية</p>
+    <button class="btn main-btn" data-act="checkout">إتمام الطلب</button>`);
+}
+function sumHtml(prov){
+  const s = sub(), f = feeFor(prov, s);
+  return `<div><span>المنتجات</span><span>${money(s)}</span></div><div><span>التوصيل</span><span>${f ? money(f) : "مجاني"}</span></div><div class="price"><span>الإجمالي</span><span>${money(s + f)}</span></div>`;
+}
+function payBoxHtml(){
+  const link = /^https:\/\//.test(SHOP.payLink) ? `<a class="btn" href="${SHOP.payLink}" target="_blank" rel="noopener">افتح رابط الدفع</a>` : "";
+  return `<div class="box">${SHOP.payInfo || "سيتواصل معك المتجر بتفاصيل الدفع الإلكتروني بعد تأكيد الطلب."}</div>${link}`;
+}
+function checkoutPanel(){
+  if (!cartItems().length) return cartPanel();
+  openPanel("إتمام الطلب", `<div class="f">
+    <label>الاسم<input id="cn1" autocomplete="name"></label>
+    <label>رقم الهاتف<input id="cp" inputmode="tel" autocomplete="tel" placeholder="07xxxxxxxxx"></label>
+    <label>المحافظة<select id="cprov">${PROV.map(x => `<option${x === "النجف" ? " selected" : ""}>${x}</option>`).join("")}</select></label>
+    <label>رابط الموقع (اختياري)<input id="cmap" placeholder="رابط خرائط كوكل"></label>
+    <button class="btn" data-act="geo" type="button">حدد موقعي</button>
+    <label>العنوان بالتفصيل<textarea id="caddr" placeholder="المنطقة، الشارع، أقرب نقطة دالة"></textarea></label>
+    <label>ملاحظات (اختياري)<input id="cnote"></label>
+    <b>طريقة الدفع</b>
+    <label class="opt"><input type="radio" name="pay" value="cod" checked><span>الدفع عند الاستلام<br>ادفع نقداً للمندوب</span></label>
+    <label class="opt"><input type="radio" name="pay" value="online"><span>الدفع الإلكتروني<br>حوّل المبلغ قبل التوصيل</span></label>
+    <div id="payBox" hidden>${payBoxHtml()}</div>
+    <div class="tot" id="sum">${sumHtml("النجف")}</div>
+    <button class="btn main-btn" data-act="place">تأكيد الطلب</button></div>`);
+}
+function orderText(o){
+  const pm = o.pay === "cod" ? "الدفع عند الاستلام" : "دفع إلكتروني";
+  return [`طلب جديد #${o.id}`, `الاسم: ${o.name}`, `الهاتف: ${o.phone}`, `المحافظة: ${o.prov}`, `العنوان: ${o.addr}`, o.map ? `الموقع: ${o.map}` : "", "المنتجات:",
+    ...o.items.map(i => `- ${i.name} × ${i.q} = ${money(i.price * i.q)}`),
+    `المنتجات: ${money(o.sub)}`, `التوصيل: ${o.fee ? money(o.fee) : "مجاني"}`, `الإجمالي: ${money(o.total)}`, `الدفع: ${pm}`, o.note ? `ملاحظات: ${o.note}` : ""].filter(Boolean).join("\n");
+}
+function placeOrder(){
+  const v = id => $("#" + id).value.trim();
+  const name = v("cn1"), phone = v("cp"), prov = v("cprov"), addr = v("caddr"), map = v("cmap");
+  if (!name) return toast("اكتب الاسم");
+  if (waNum(phone).length < 10) return toast("اكتب رقم هاتف صحيح");
+  if (!addr && !map) return toast("اكتب العنوان أو الصق رابط الموقع");
+  const s = sub(), f = feeFor(prov, s);
+  const o = {id:Date.now().toString(36).toUpperCase().slice(-6), name, phone, prov, addr, map, note:v("cnote"), pay:$("input[name=pay]:checked").value,
+    items:cartItems().map(x => ({name:x.p.name, price:x.p.price, q:x.q})), sub:s, fee:f, total:s + f};
+  cart = {}; saveCart(); badge();
+  const num = waNum(PHONE), txt = orderText(o);
+  openPanel("تم تجهيز طلبك", `<p>رقم طلبك <b>#${o.id}</b>. لإكمال الطلب أرسله للمتجر على واتساب.</p>
+    ${num ? `<a class="btn main-btn" target="_blank" rel="noopener" href="https://wa.me/${num}?text=${encodeURIComponent(txt)}">أرسل الطلب على واتساب</a>` : "<p>رقم واتساب المتجر غير مضاف بعد. انسخ الطلب وأرسله للمتجر.</p>"}
+    <p>نص الطلب:</p><textarea id="otx" rows="10" readonly></textarea>
+    <button class="btn" data-act="copy">نسخ نص الطلب</button>
+    ${o.pay === "online" ? `<p><b>الدفع الإلكتروني</b></p>${payBoxHtml()}` : ""}`);
+  $("#otx").value = txt;
+}
+
+const change = (id, by) => { cart[id] = (cart[id] || 0) + by; if (cart[id] <= 0) delete cart[id]; saveCart(); badge(); };
+const ACTIONS = {
+  add: t => { change(t.dataset.id, 1); toast("أضيف للسلة"); },
+  cart: cartPanel,
+  close: () => ov.close(),
+  inc: t => { change(t.dataset.id, 1); cartPanel(); },
+  dec: t => { change(t.dataset.id, -1); cartPanel(); },
+  rm: t => { delete cart[t.dataset.id]; saveCart(); badge(); cartPanel(); },
+  checkout: checkoutPanel,
+  geo: () => {
+    if (!navigator.geolocation) return toast("الصق رابط الموقع من خرائط كوكل");
+    navigator.geolocation.getCurrentPosition(
+      p => { $("#cmap").value = `https://www.google.com/maps?q=${p.coords.latitude},${p.coords.longitude}`; toast("تم تحديد الموقع"); },
+      () => toast("تعذر تحديد الموقع. الصق رابط الموقع من خرائط كوكل"), {timeout:8000});
+  },
+  place: placeOrder,
+  copy: async () => {
+    try { await navigator.clipboard.writeText($("#otx").value); toast("تم النسخ"); }
+    catch (e) { $("#otx").select(); toast("حدد النص وانسخه"); }
+  }
+};
+document.addEventListener("click", e => { const t = e.target.closest("[data-act]"); if (t) ACTIONS[t.dataset.act](t); });
+document.addEventListener("change", e => {
+  if (e.target.name === "pay") $("#payBox").hidden = e.target.value !== "online";
+  else if (e.target.id === "cprov") $("#sum").innerHTML = sumHtml(e.target.value);
+});
+badge();
+</script>
+</body>
+</html>
